@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Souharya ❤️🫧💌🌷🎀</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+background:linear-gradient(to bottom,#fff0f5,#ffe6f0);
+font-family:'Brush Script MT', cursive;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Intro */
+#intro{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+animation:fadeIn 2s ease-in-out;
+}
+
+.ribbon{
+font-size:40px;
+color:#ff4d88;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+
+/* Envelope */
+#envelopeSection{
+display:none;
+margin-top:40px;
+}
+
+.envelope{
+width:200px;
+height:130px;
+background:white;
+margin:auto;
+border-radius:8px;
+position:relative;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.envelope:before{
+content:"🌸🌷🌸";
+position:absolute;
+top:40%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:30px;
+opacity:0.7;
+}
+
+/* Letter */
+#letter{
+display:none;
+background:white;
+width:90%;
+max-width:500px;
+margin:20px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+font-size:20px;
+line-height:1.6;
+animation:slideUp 1.5s ease forwards;
+}
+
+@keyframes slideUp{
+from{transform:translateY(100px);opacity:0;}
+to{transform:translateY(0);opacity:1;}
+}
+
+/* Polaroids */
+#gallery{
+display:none;
+margin-top:30px;
+}
+
+.polaroid{
+width:150px;
+background:white;
+padding:10px;
+margin:10px;
+display:inline-block;
+box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.polaroid img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.caption{
+font-size:16px;
+margin-top:5px;
+}
+
+/* Petals */
+.petal{
+position:fixed;
+top:-10px;
+width:12px;
+height:12px;
+background:pink;
+border-radius:50%;
+opacity:0.7;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh);
+}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+<h1 style="font-size:45px;color:#ff3385;">SOUHARYA 🎀</h1>
+<div class="ribbon">💗💗💗</div>
+</div>
+
+<div id="envelopeSection">
+<div class="envelope" onclick="openLetter()"></div>
+<p style="color:#ff4d88;">Tap the envelope 💌</p>
+</div>
+
+<div id="letter">
+
+Three years is a long time. Long enough to know someone’s habits, moods, strengths, and flaws. Long enough to laugh at the same inside jokes and also argue about the smallest things. And yes, we fight a lot. Sometimes over important things, sometimes over things that don’t even matter the next day. But somehow, even after all the arguments, we’re still here.
+We’ve had moments where we didn’t agree at all. Times when we misunderstood each other. Times when we probably both thought, “Why are we even fighting about this?” But what makes these three years different is that we never let the fights be the end of the story. We cool down. We talk. We come back. And that says more than pretending everything is perfect.
+Not everything has been smooth. There were stubborn moments. Ego moments. Silent moments. But there were also loud laughter, random conversations at odd hours, and memories that still make us smile. The balance of chaos and comfort is what makes it real.
+We’ve grown over these three years. Maybe we learned patience the hard way. Maybe we learned how to understand each other better after disagreements. Maybe we learned that being together doesn’t mean never fighting — it means not giving up after the fight.
+There’s something strong about choosing to stay connected even when it would be easier to walk away. Three years of arguments, laughter, lessons, and memories. Three years of figuring things out instead of quitting.
+And honestly, that’s what makes it meaningful.
+Not perfect. Not dramatic. Just real.
+Three years — and still standing..
+
+Happy Valentine’s Day 🫧🌷
+</div>
+
+<div id="gallery">
+<div class="polaroid">
+<img src="photo1.jpeg">
+<div class="caption">Sunshine mixed with a little smile ☀️ 💕</div>
+</div>
+
+<div class="polaroid">
+<img src="photo2.jpeg">
+<div class="caption">Cute but low-key charming 🌸</div>
+</div>
+
+<div class="polaroid">
+<img src="photo3.jpeg">
+<div class="caption"><datagrid> 
+Dr.Souharya Das
+</datagrid>. 💖</div>
+</div>
+</div>
+
+<audio id="bgMusic" src="music.mp3"></audio>
+
+<script>
+
+/* Show envelope after intro */
+setTimeout(()=>{
+document.getElementById("intro").style.display="none";
+document.getElementById("envelopeSection").style.display="block";
+},3000);
+
+/* Open letter */
+function openLetter(){
+document.getElementById("letter").style.display="block";
+document.getElementById("gallery").style.display="block";
+document.getElementById("bgMusic").play();
+startPetals();
+}
+
+/* Petals effect */
+function startPetals(){
+for(let i=0;i<30;i++){
+let petal=document.createElement("div");
+petal.classList.add("petal");
+petal.style.left=Math.random()*100+"vw";
+petal.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(petal);
+}
+}
+
+</script>
+
+</body>
+</html>
